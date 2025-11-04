@@ -1,0 +1,23 @@
+<%- include("templates/header.ejs") %>
+  <h2>Formulario de Registro</h2>
+  <form action="procesar.php" method="post">
+    <fieldset>
+      <legend>Datos Personales</legend>
+      
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required><br><br>
+      
+      <label for="apellido">Apellido:</label>
+      <input type="text" id="apellido" name="apellido" required><br><br>
+      
+      <label for="fecha">Fecha de nacimiento:</label>
+      <input type="date" id="fecha" name="fecha"><br><br>
+    </fieldset>
+    <br>
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Borrar">
+    
+  </form>
+</body>
+<%- include("templates/footer.ejs") %>
+

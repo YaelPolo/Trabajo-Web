@@ -1,0 +1,30 @@
+<%- include("templates/header.ejs") %>  
+
+<h1 class="text-primary">Inicio</h1>
+<p>Lorem ipsum dolor, sit amet consectetur adipisicing elit...</p>
+
+<%
+    var a = 5, b = 10;
+    var c = a + b;
+    var texto = "Hola, es el valor de una variable";
+%>
+
+<p><%= "La suma de a + b es " + c %></p>
+<a href="/info/<%= c %>">Enviar datos</a>
+
+<h2>Tabla de artistas</h2>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Artista</th>
+        </tr>
+    </thead>
+    <tbody>
+        <% artistas.forEach((artista) => { %>
+            <tr>
+                <td><%= artista %></td>
+            </tr>
+        <% }) %>
+    </tbody>
+</table>
+<%- include("templates/footer.ejs") %>
